@@ -1,0 +1,6 @@
+{
+  "name": "UzEng AI",
+  "description": "Personal AI English Tutor for Uzbek learners with adaptive lessons, voice and text practice, 8 learning games, and checkpointed local progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
